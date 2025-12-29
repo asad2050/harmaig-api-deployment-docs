@@ -4,7 +4,7 @@
 > This repository was created recently to document this project.
 > The original implementation resides in a private, company-owned repository
 > and cannot be shared publicly due to intellectual property restrictions.
->
+
 > This repository focuses on **deployment strategy, infrastructure setup,
 > and production configuration**, not application source code.
 
